@@ -1,0 +1,13 @@
+{
+  "name": "css-train-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "pnpm -F lottery-app dev",
+    "build": "pnpm -F lottery-app build",
+    "preview": "pnpm -F lottery-app preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.2"
+  }
+}

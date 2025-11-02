@@ -1,0 +1,19 @@
+# Node / pnpm / Vite
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+*.log
+dist/
+coverage/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Env files
+.env*
+
+# Build artifacts
+packages/**/dist/

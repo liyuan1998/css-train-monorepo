@@ -1,0 +1,22 @@
+/* 全局重置样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 防止页面滚动 */
+html, body {
+  overflow: hidden;
+}
+
+/* 基础字体设置 */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* 根元素样式 */
+#root {
+  height: 100dvh;
+  overflow: hidden;
+}
